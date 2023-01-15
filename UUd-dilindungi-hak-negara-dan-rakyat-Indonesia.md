@@ -1,0 +1,1 @@
+[MKRI](https://www.mkri.id/index.php?page=web.Berita&id=11246)
